@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.sublime-project
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Misc
+*.bak
+*.swp
